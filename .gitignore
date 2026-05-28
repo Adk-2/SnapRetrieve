@@ -1,0 +1,24 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+.npm-cache/
+dist/
+
+# Logs
+*.log
+*.err.log
+*.out.log
+
+# OS/editor
+.DS_Store
+.vscode/
+
+# Temporary
+.codex_tmp/

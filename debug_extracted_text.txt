@@ -1,0 +1,635 @@
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY 
+JNANASANGAMA, BELAGAVI – 590018 
+ 
+ 
+An Internship Report  
+on 
+Software Developer Intern 
+ 
+Submitted in partial fulfillment for the award of degree of 
+ 
+Bachelor of Engineering 
+in 
+Computer Science and Business Systems 
+Submitted by 
+ 
+                 Charishma Shivani          4SO21CB013 
+ 
+Internship Carried Out  
+at 
+Semnox Solutions Pvt Ltd 
+ 
+         
+Internal Guide        External Guide 
+Dr Shajahan Aboobacker      Ms Chadrakanthi P. 
+Associate Professor        Product Manager 
+St Joseph Engineering College               Semnox Solutions Pvt Ltd  
+ 
+Department of Intelligent Computing & Business Systems 
+St Joseph Engineering College, An Autonomous Institution 
+Mangaluru - 575028 
+2024-25
+
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY 
+JNANASANGAMA, BELAGAVI – 590018 
+ 
+ 
+An Internship Report  
+on 
+Software Developer Intern 
+ 
+Submitted in partial fulfillment of the requirements for the degree 
+ 
+Bachelor of Engineering 
+in 
+Computer Science and Business Systems 
+Submitted by 
+ 
+           Charishma Shivani           4SO21CB013 
+ 
+ 
+ 
+ 
+Department of Intelligent Computing & Business Systems 
+St Joseph Engineering College, An Autonomous Institution,  
+Mangaluru - 575028 
+2024-25
+
+St Joseph Engineering College, Mangaluru – 575 028 
+An Autonomous Institution 
+Department of Intelligent Computing & Business Systems 
+ 
+ 
+ 
+CERTIFICATE 
+ 
+Certified that the Internship Work titled Software Developer Intern was carried out 
+by Ms. Charishma Shivani, bearing USN 4SO21CB013, a Bonafide student of final 
+year B.E. in partial fulfilment for the award of Bachelor of Engineering in Computer 
+Science and Business Systems of the Visvesvaraya Technological University, 
+Belagavi, during the year 2024 -25. Further, it is certified that all 
+corrections/suggestions indicated during Internal Evaluation have been incorporated 
+in this report. 
+ 
+ 
+------------------------                                 ----------------------------------                 ------------------------------
+Dr Shajahan Aboobacker  Dr Rio D’Souza             Dr Rio D’Souza 
+Internal Guide        Head of the Department        Principal 
+ 
+ 
+External Viva Voce Examination 
+ 
+Name of the Examiners                                                        Signature with Date 
+ 
+ 
+1. --------------------------------------                                                                     --------------------------------- 
+ 
+ 
+2. --------------------------------------                                                                     .--------------------------------
+
+
+
+DECLARATION 
+ 
+ 
+I, Charishma Shivani, bearing USN 4SO21CB013, student of final year B.E. in Computer 
+Science and Business Systems, St Joseph Engineering College, Mangaluru, hereby declare that 
+the Internship Work titled “Software Developer Intern” has been duly executed by me from 
+27 January 2025 to 09 May 2025, at Semnox Solutions Pvt Ltd, Mangaluru. Further, the “Tasks 
+Performed” section of this report represents the work done solely by me and does not contain 
+any statements falsely claiming work done by others, as my own.  
+ 
+ 
+Date:   23/05/2025                                                                                          
+Place:  Mangaluru                                                                                     Charishma Shivani
+
+ACKNOWLEDGMENT 
+ 
+I would like to express my heartfelt gratitude to Mr. Mohammad Iqbal, Chairman of Semnox 
+Solutions Pvt Ltd , and Mr. Kiran Karanki, CEO , for providing me with the valuable 
+opportunity to intern at such an innovative and dynamic organization.  
+I want to thank my managers, Ms. Tahseen Khan and Ms. Chandrakanthi P, for their constant 
+guidance, encouragement, and support throughout my internship. Their mentorship played a 
+crucial role in helping me learn and grow during this journey.  
+ I would like to express my deepest sense of gratitude to my Internal Guide, Dr. Shajahan 
+Aboobacker, Associate Professor, Department of Intelligent Computing and Business Systems  
+and Internship Coordinator, Mr. Davor John D’Souza , Assistant Professor , Department of 
+Intelligent Computing and Business Systems, SJEC, Mangalore for their guidance, support and 
+mentorship throughout this internship. 
+ It is my privilege to express my thanks to Dr Rio Dsouza , the Head of the Department  of 
+Intelligent Computing and Business Systems for his encouragement for the successful completion 
+of this Internship. 
+I wish to express our deep appreciation to our Assistant Director, Rev. Fr. Kenneth Crasta, our 
+esteemed Director, Rev. Fr. Wilfred Prakash Dsouza and our Principal, Dr. Rio Dsouza,  for 
+their unwavering support and encouragement throughout this journey. 
+I am also deeply thankful to all the seniors at Semnox for their warm support, timely help, and for 
+always being approachable. Their assistance and insights made my learning experience enriching 
+and memorable. 
+Finally, I want to acknowledge and express gratitude to my parents and friends. They have been a 
+constant source of inspiration and have played an instrumental role in the successful completion 
+of the internship.
+
+Executive Summary 
+I served as the Software Developer Intern at Semnox Solutions Pvt Ltd from 27 January 2025 to 
+09 May 2025, taking on the role of Junior Software Developer in MSI (Microsoft Installer) team.  
+Semnox Solutions Pvt Ltd, founded in 2008 and headquartered in Mangalore, India, offers 
+integrated technology solutions for the entertainment and leisure industry. Its flagship product, 
+Parafait, provides cashless systems, RFID access control, POS, kiosks, and real -time analytics to 
+streamline operations. With a presence in over 60 countries, Semnox serves amusement parks, 
+FECs, water parks, and food courts, delivering innovative, scalable, and customer -centric 
+solutions. 
+The objective of the internship was to enhance and modernize the MSI (Microsoft I nstaller) for 
+Semnox’s enterprise software by transitioning its UI from WiX to WPF. The project aimed to 
+improve user experience and installation flexibility. Technologies and tools used included C#, 
+.NET, WPF (XAML), WiX Toolset, and Visual Studio, with tasks focused on feature development, 
+UI design, and functional validation. 
+ 
+This internship gave me the opportunity to enhance my professional skills and gain valuable 
+industry experience in a real -world software development environment. Technically, I 
+strengthened my knowledge of C#, .NET, WPF, and the WiX Toolset while working on the MSI 
+installer project. I learned to build intuitive user interfaces, implement installation logic, and 
+handle system -level configurations using Visual Studio. Additionally, I  gained exposure to 
+functional validation and quality assurance processes. 
+On the non -technical side, the internship improved my communication, teamwork, and time 
+management skills through regular interaction with cross-functional teams and progress reporting. 
+It also boosted my problem-solving abilities and adaptability in a professional setting. I was able 
+to complete the assigned tasks efficiently and gained confidence in applying theoretical knowledge 
+to practical scenarios. Overall, the internship has equipped me with a strong foundation in both 
+technical development and professional conduct, which will significantly benefit my future career. 
+ 
+          Charishma Shivani
+
+CONTENTS 
+ 
+Sl No. Title Page No. 
+1 About the Institution 1 
+1.1 Introduction 1 
+1.2 Services offered by the Institution 2 
+1.3 Contact Details 2 
+2 About the department 3 
+2.1 Introduction 3 
+2.2 Roles and Responsibilities 3 
+3 Tasks Performed 5 
+3.1 Weekly Report 5 
+3.2 Project Work 8 
+3.3 Snapshots 9 
+4 Reflection Notes 11 
+4.1 Experience 11 
+4.2 Technical Outcomes 11 
+4.3 Non-Technical Outcomes 12 
+ References 13
+
+Figure Index 
+ 
+Figure No. Title Page No. 
+Figure 3.3.1 Splash screen 9 
+Figure 3.3.2 Drive Selection 9 
+Figure 3.3.3 Installation Screen 9 
+Figure 3.3.4 Progress Update Screen 10 
+Figure 3.3.5 Installation Successfully completed 10 
+Figure 3.3.6 Installation Interrupted 10
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 1   
+Chapter 1 
+About The Institution 
+1.1 Introduction 
+Semnox Solutions, founded in 2008 and headquartered in Mangalore, India, is a leading provider 
+of comprehensive technology solutions for the entertainment and leisure industry. The company 
+specializes in delivering integrated systems that streamline operat ions and enhance customer 
+experiences across various venues, including family entertainment centers (FECs), amusement 
+parks, water parks, food courts, and more. Semnox's flagship product suite, Parafait, offers a 
+range of services such as cashless payment systems, self-service kiosks, RFID -based access 
+control, ticketing solutions, and real-time data analytics. These solutions are designed to improve 
+operational efficiency and drive business growth, and are trusted by clients worldwide, with 
+deployments in over 2,800 sites across more than 60 countries.   
+The company's commitment to innovation and excellence has been recognized with multiple 
+industry accolades, including two IAAPA Brass Ring Awards and seven Innovative Product of 
+the Year awards at the annua l IAAPI conference. Semnox's vision is to be the most admired 
+solutions provider to the leisure and hospitality industry, leveraging technology and intellect to 
+deliver the best business value to customers. Their mission focuses on helping clients derive 
+business benefits from innovative, complete, and high -quality technology -led solutions, 
+delivered through a customer-centric and solution-focused team.   
+With a strong presence in regions including India, the United States, the United Kingdom, the 
+United Arab Emirates, Saudi Arabia, Latin America, and China, Semnox continues to expand 
+its global footprint. Recent developments include the opening of a dedicated office in Jeddah, 
+Saudi Arabia, to strengthen support in the Middle East market. Additionally, the company has 
+introduced innovative products like the Radian Smart Wristband, an advanced RFID -based 
+solution that enhances time -based access management at entertainment venues. Semnox's 
+dedication to continuous innovation and customer satisfaction positions it as a trusted partner in 
+transforming operations within the entertainment and leisure industry. Semnox Solutions offers 
+a comprehensive suite of products designed to streamline operations and enhance guest 
+experiences in the entertainment and leisure industry. Their flagship product, Parafait, provides 
+an integrated solution tailored for various 3 venues, including family entertainment centers 
+(FECs), amusement parks, water parks, and food courts
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 2   
+1.2 Services offered by the Institution 
+ 
+● Point-of-Sale (POS) System: Parafait's POS system integrates all transactional points and 
+services, from card sales to party bookings, into a single channel. It supports touch screens 
+and standard PCs, customizable product buttons, and integrates with various peripherals like 
+cash drawers and barcode readers. 
+● Self-Service Kiosks: The Parafait Komplete kiosk is a self -contained unit with an in -built 
+server, ideal for small businesses or remote locations. It allows customers to purchase or 
+recharge cards and check balances throu gh an intuitive touchscreen interface, accepting 
+payments via cash or credit/debit cards.   
+● RFID Readers: The Parafait LuminOS is a flagship RFID reader that supports both 2.4 GHz 
+and 5 GHz Wi -Fi networks. It offers diverse functionality, including the abi lity to play 
+videos and pull digital content from the server over the air, enhancing user engagement.   
+● Online Booking Integration:  Parafait integrates with online travel agencies like Viator, 
+enabling real-time synchronization of bookings and ticketing. This integration allows venues 
+to display their products on Viator, facilitating seamless online reservations and capacity 
+planning.   
+● Capacity Planning and Social Distancing Tools:  In response to the need for social 
+distancing, Parafait offers features tha t assist venues in capacity planning. The system 
+enables online bookings, real -time visitor tracking, and displays visitor counts through 
+digital signage, ensuring compliance with safety guidelines. 
+ 
+1.3 Contact Details 
+Address: Punja Building Annexe, MG Road, Lalbagh, Mangalore, Karnataka – 575003, India 
+Website: https://www.semnox.com/
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 3   
+Chapter 2 
+About The Department 
+2.1 Introduction 
+The MSI (Microsoft Installer) department at Semnox Solutions plays a vital role in delivering seamless 
+deployment mechanisms for the company’s suite of enterprise software. As a cornerstone of the software 
+release pipeline, the MSI team is responsible for crafting and maintaining installer packages that ensure 
+smooth installation, configuration, and upgrades across diverse client environments. The department 
+primarily works with t echnologies like WiX (Windows Installer XML), which provides a declarative 
+approach to authoring installation packages, and WPF (Windows Presentation Foundation) for creating 
+modern, user -friendly installer interfaces. Their scope of work extends from basi c setup scripting to 
+advanced customization, such as dynamic dialog handling, system checks, and configuration 
+validation—all tailored to improve the user experience while preserving system integrity. 
+Beyond development, the MSI department is deeply integr ated with quality assurance and cross -
+functional testing workflows. The team regularly performs compatibility checks across different 
+Windows OS versions and system configurations to ensure that the installer behaves reliably in all 
+scenarios. This include s addressing edge cases, handling permission issues, and verifying that 
+installations proceed correctly even in enterprise -controlled environments with strict policies. The 
+department also collaborates closely with other product and support teams to incorporate client-specific 
+requirements, resolve deployment-related bugs, and improve end-user documentation. Their goal is not 
+only to deliver technically sound installation packages but also to ensure that the entire deployment 
+process is intuitive, efficient, and adaptable to enterprise-level needs. 
+ 
+2.2 Roles and Responsibilities 
+The various roles and responsibilities I undertook during my internship at Semnox include: 
+2.2.1 Package Enhancer 
+One of my primary responsibilities was enhancing existing MSI packages built using WiX 
+(Windows Installer XML). I modified XML scripts to support custom installation logic and 
+user-driven configuration. This included tasks such as reconfiguring installation dialogs, 
+managing component sequencing, and customizing behavior based on user selections. I also 
+explored how installer actions could be extended to support flexible installations across 
+different client systems, thus increasing the installer’s adaptability.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 4   
+2.2.2 Installer UI Developer (WPF) 
+A major focus area during my internship was transitioning the traditional installer UI from 
+a static WiX interface to a dynamic and modern WPF (Windows Presentation Foundation) 
+interface. I learned and applied XAML to design responsive, user -friendly windows, and 
+implemented features like folder p ath selection, administrator privilege detection, and 
+custom error messaging. The use of data binding and event -driven programming allowed 
+the UI to respond intelligently to user input, improving the overall user experience. 
+2.2.3 Pre-Development Validator and Tester 
+Before diving into development, I was assigned to validate existing software modules such 
+as the WMS (Warehouse Management System) and Web Inventory. This involved writing 
+and executing detailed test cases, identifying discrepancies, and ensuring the  system’s 
+behavior aligned with business expectations. I also performed UI testing across multiple 
+browsers and screen sizes to ensure layout consistency and responsiveness. This phase laid 
+a strong foundation for understanding the system and its user base. 
+2.2.4 Code Reviewer and Collaborator 
+Throughout the internship, I worked in a collaborative development environment where 
+code reviews were a routine part of the workflow. Under the guidance of senior developers 
+like Mr. Guruprasad Majappa Kodaja, I received v aluable feedback on code structure, 
+readability, and adherence to team standards. These sessions helped me improve the quality 
+of my code, follow team conventions, and develop professional coding practices. I also 
+learned to ask questions proactively and take ownership of my assigned features. 
+These combined responsibilities gave me in -depth exposure to enterprise -level software development 
+and deployment practices. From editing low -level installer scripts and building advanced UI 
+components, testing, code reviewing, and using version control tools effectively, I gained a broad and 
+practical understanding of how professional software teams operate. This experience not only 
+strengthened my technical skills but also helped me appreciate the importance of quality, collaboration, 
+and user-centric design in building software that makes a real impact.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 5   
+Chapter 3 
+Tasks Performed 
+3 W 
+3.1 Weekly Report 
+3.1.1 Week 1 – Onboarding and Orientation 
+The internship commenced with a structured onboarding session led by Ms. Kavitha Shetty, 
+HR representative at Semnox Solutions. The session included an overview of the company’s 
+vision, mission, key products, workplace policies, and expectations. We were introduced to 
+the different departments and their functions, and were given system  credentials, ID cards, 
+and an introductory walkthrough of the tools and resources we would use. This orientation 
+helped create a smooth transition into the company environment and laid a strong foundation 
+for the weeks to follow. 
+3.1.2 Weeks 2 to 4 – Product Training with SIT Team 
+Over the next three weeks, we underwent intensive product training under the Support & 
+Implementation Team (SIT) . This phase was vital in building a strong understanding of 
+Semnox's Parafait ecosystem, which includes the POS system, RFID-based access control, 
+kiosks, online booking integrations, and capacity planning tools. We explored system 
+configurations, hands -on demonstrations, and client -side use cases. These insights were 
+crucial in later stages, especially when we were involved in validation and development. 
+3.1.3 Week 5 – Hardware Assembly Training 
+During this week, we shifted focus to the Assembly Division , where we observed the 
+internal construction and testing of Semnox’s hardware devices like kiosks, POS systems, 
+and RFID readers. We gained insights into how physical components were integrated, tested 
+for quality, and prepared for deployment. Understanding the hardware layer gave us a better 
+appreciation of how the software interfaces with physical devices and how hardware design 
+influences software requirements. 
+3.1.4 Week 6 – IT Team Training 
+The sixth week involved training with the IT department, where we learned about system 
+infrastructure management. This included setting up internal servers, maintaining networks 
+and database conf iguration. We also got an introduction to how the IT team supports 
+installations and troubleshooting across multiple geographies. This experience helped in 
+understanding the broader operational ecosystem within which Semnox software operates.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 6   
+3.1.5 Week 7 – Experience Center Scenarios 
+To assess our understanding post -training, we were given scenario -based exercises at the 
+Semnox Experience Center. These scenarios replicated real -time customer environments 
+where we had to test functionalities such as ticketing flows, card recharges, kiosk behavior, 
+and RFID scanning. This hands -on task helped us connect theory to practice and test our 
+ability to troubleshoot common issues. The goal was to validate our grasp of the system and 
+prepare us for assignments in the development or support teams. 
+3.1.6 Week 8 – Start of Development Phase and Functional Validation  
+The beginning of my placement in the MSI (Microsoft Installer) development team under 
+the guidance of Ms. Tahaseen Khan and Ms. Chandrakanthi P. Before diving into core 
+development tasks, I was assigned a dev validation task to test two key modules of the 
+Parafait system. The validation involved checking for functional consistency, UI 
+responsiveness, and accurate backend data handling. We were instructed to update the issues 
+to the QA tracker for the concerned developer to fix the issue. This task gave me a firm grip 
+on how web modules interact with databases and backend services. 
+3.1.7 Week 9 to 10 - WPF UI Transition & Installation Path Update  
+I led the transition from a tradit ional WiX-based installer UI to a modern, user -friendly 
+interface using Windows Presentation Foundation (WPF). This required understanding 
+WPF layouts, event handling, and control structures to design an interactive installer. I also 
+explored packaging the WPF app within the MSI for future integration via custom actions. 
+Additionally, I modified the default installation path for 64 -bit compatibility, involving 
+property adjustments and registry checks. Regular code reviews with improved UI 
+consistency, modul arity, and standards compliance, enhancing code quality and 
+maintainability. 
+3.1.8 Week 11 to 12 - Embedding WPF in MSI & Admin Privilege 
+I focused on embedding the WPF application into the MSI installer and launching it via 
+Custom Action, requiring an in -depth understanding of MSI execution flow. Using 
+CustomAction.cs, I managed the logic to trigger and close the WPF UI at appropriate stages. 
+I also worked with WiX extensions to configure execution order, parameter passing, and 
+error handling. Additionally, I enforced administrator privileges by modifying WiX settings, 
+allowing system-level tasks to run without permission issues. These enhancements were 
+thoroughly tested across various system configurations to ensure a smooth, secure, and 
+reliable installation experience.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 7   
+3.1.9 Week 13: Creating Interactive UI & Server MSI Optimization  
+I enhanced the WPF-based installer by adding an interactive progress bar, offering real-time 
+feedback and improving user experience. The progress bar was designed using WPF 
+controls and accurately reflected installation status. Simultaneously, I optimized the Server 
+MSI by removing obsolete components like the kiosk, gateway modules, and user 
+encryption screen, simplifying the installation process. I validated these changes through 
+extensive testing across different deployment scenarios, ensuring interdependent features 
+remained functional and the user experience remained smooth. 
+3.1.10 Week 14: Drive Selection in WPF & Finalizing MSI Changes  
+I enhanced the installer’s flexibility by adding a drive selection feature to the WPF -based 
+interface, allowing users to choose their installation directory —ideal for systems with 
+multiple drives. This involved dynamic handling of WPF UI components, capturing user 
+input, and mapping it to MSI properties vi a custom actions. I also finalized Server MSI 
+optimizations, validating previous changes like the removal of kiosk, gateway modules, and 
+the user encryption screen. Extensive testing across various environments ensured 
+compatibility, stability, and a smoother, more customizable installation experience. 
+3.1.11 Week 15: Final Integration, Testing & Code Reviews  
+I focused on wrapping up the final stages of the WPF integration into the MSI installer. This 
+involved completing the remaining components such as comprehens ive error handling 
+mechanisms, accurate installer property mapping, and seamless interaction between the 
+WPF UI and backend scripts that controlled the core installation logic. I ensured that all user 
+inputs collected through the WPF interface were correct ly passed to the MSI installer and 
+that appropriate error messages were displayed for any invalid or unexpected behavior. In 
+parallel, I participated in the final rounds of code reviews led by Mr. Guruprasad Kodaja, 
+where I received detailed feedback on th e modular structure of my implementation, the 
+clarity and consistency of the UI logic, and the maintainability of the overall codebase. 
+These sessions were instrumental in refining my approach and improving the robustness of 
+the installer. I also carried out extensive end-to-end testing of the complete installer package, 
+verifying every feature —from drive selection and progress tracking to system -level 
+permissions and backend execution. The goal was to ensure a smooth, intuitive, and error -
+free installation process for users. By the end of the week, the installer was fully functional, 
+polished, and aligned with the intended design and deployment goals.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 8   
+3.2 Project Work 
+Description: 
+During the latter half of my internship at Semnox Solutions Pvt Ltd, I was assig ned to the MSI 
+(Microsoft Installer) development team, where my primary focus was on modernizing and enhancing 
+the user interface of the existing MSI installer for Semnox’s Parafait suite. The legacy installer was built 
+using WiX, which, while efficient fo r basic XML -based packaging, lacked the flexibility and visual 
+polish expected in modern enterprise-grade installers. My project involved transitioning the installer’s 
+UI from WiX to Windows Presentation Foundation (WPF), offering a more intuitive and resp onsive 
+installation experience for users deploying the Parafait application stack. 
+The new WPF-based installer was designed and developed using Visual Studio and XAML, enabling 
+dynamic UI elements, conditional navigation flows, and real -time feedback durin g installation. That 
+ensured smoother deployment, reduced setup complexity, and improved user control during installation. 
+ Installation Path Modification : Users can now select a custom installation path, moving the 
+default from Program Files (x86) to Program Files for better compatibility on 64 -bit systems. 
+This flexibility enhances storage management and supports enterprise IT policies. 
+ Administrator Privileges Requirement: The installer now checks and requires administrator 
+rights before proceeding w ith the installation. This prevents unauthorized installations and 
+ensures access to system-level directories and registry changes. 
+ Drive Selection for POS MSI : A new interface allows users to select the drive for POS 
+installation in systems with multiple drives. This offers better storage allocation and 
+customization for enterprise setups. 
+ Progress Bar Integration: The UI includes a real-time progress bar that reflects the installation 
+stages and completion percentage. This improves user engagement and provides feedback during 
+longer setup processes. 
+Throughout this project, I collaborated with senior developers and participated in regular code reviews 
+under the guidance of Mr. Guruprasad Kodaja. These sessions helped reinforce best practices in UI 
+structuring, modular code organization, and version control via TFS. I also performed rigorous testing 
+to validate installation paths, feature toggles, and user privilege checks, ensuring compatibility with 
+various system configurations. The project not only enhanced my proficiency in WPF and installer logic 
+but also gave me valuable experience in developing scalable and user -focused deployment tools for 
+enterprise applications.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 9   
+3.3 Snapshots  
+ 
+Figure 3.3. 1 
+ 
+Figure 3.3. 2 
+ 
+Figure 3.3. 3
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 10   
+ 
+Figure 3.3. 4 
+ 
+Figure 3.3. 5 
+ 
+Figure 3.3. 6
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 11   
+Chapter 4 
+Reflection Notes 
+ 
+4.1 Experience 
+The internship at Semnox Solutions Pvt Ltd was a transformative experience that provided me with 
+a comprehensive understanding of enterprise-level software development, product implementation, 
+and system integration within the entertainment and leisure domain. Through structured training 
+under the SIT, Assembly, and IT teams, followed by hands -on exposure in the experience center 
+and later development tasks, I gained practical insight into the functionality of complex systems 
+like the Parafait suite. Working in the MSI development team allowed me to enhance my technical 
+skills in WPF, Visual Studio, and installation packaging while contributing to real -world product 
+improvements. The mentorship of experienced professionals, colla borative environment, and 
+consistent feedback helped me grow both technically and professionally, equipping me with the 
+confidence and skills required for a career in software development. 
+4.2 Technical Outcomes 
+The technical skills acquired and strengthened include: 
+ C# and .NET Framework : Gained hands -on experience in C# for developing Windows -
+based applications and understood the core components of the .NET framework used in 
+enterprise solutions. 
+ WPF (Windows Presentation Foundation): Learned and applied XAML to design interactive 
+and responsive user interfaces for the MSI installer, utilizing data binding and event-driven 
+logic. 
+ WiX Toolset: Worked with WiX to understand XML -based installer packaging and later 
+migrated to WPF to improve UI and user experience in installer applications. 
+ Installation Logic: Developed features like customizable installation paths, administrator 
+privilege enforcement, and conditional module deployment logic within the MSI installer. 
+ Visual Studio: Used Visual Studio extensively for coding, debugging, and managing the 
+WPF and WiX projects effectively. 
+ TFS (Team Foundation Server):  Gained experience in version control, code reviews, and 
+collaborative development using TFS, ensuring clean code management and peer-reviewed 
+submissions.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 12   
+4.3 Non-Technical Outcomes 
+The internship also contributed significantly to non-technical growth: 
+ Communication Skills: Improved verbal and written communication through regular 
+interactions with managers, developers, and cross-functional teams, as well as through 
+documentation and reporting. 
+ Team Collaboration: Learned how to work effectively in a team environment by 
+collaborating with SIT, IT, and Development teams, and coordinating tasks during training 
+and project phases. 
+ Time Management: Balanced multiple responsibilities such as training, project validation, 
+development tasks, and reporting within tight deadlines. 
+ Problem-Solving: Tackled real -world challenges like UI transition issues and functional 
+bugs with a structured approach, critical thinking, and research. 
+ Adaptability: Adapted quickly to different domains —from product training to hands -on 
+assembly tasks, IT setup, and software development—demonstrating flexibility in learning. 
+ Attention to Detail: Sharpened through code reviews and validation tasks, helping me catch 
+minor bugs, ensure UI consistency, and maintain high-quality deliverables. 
+ Professionalism: Gained workplace etiquette and experience in structured corporate 
+environments, including meetings, progress reviews, and reporting hierarchies.
+
+Software Developer 
+ 
+ 
+Department of Intelligent Computing and Business Systems, SJEC, Mangaluru 
+ 
+ 
+                                        
+ 
+Page | 13   
+REFERENCES 
+ 
+[1] Semnox Solutions Pvt Ltd – Official Website. https://www.semnox.com 
+[2] Semnox Parafait Product Overview – Company Product Manuals (Accessed during training) 
+[3] Internal Training Material – SIT, Assembly, and IT Teams at Semnox (2025) 
+[4] Windows Installer & Visual Studio - https://learn.microsoft.com/en-us/visualstudio/install/ 
+[5] WiX Toolset Documentation – https://wixtoolset.org/documentation/ 
+[6] WPF and XAML UI Development – https://learn.microsoft.com/en-us/dotnet/desktop/wpf/ 
+[7] Official Semnox Documentation - MSI & MSP Manuals 
+[8] TFS (Team Foundation Server) – Microsoft Documentation 
+ https://learn.microsoft.com/en-us/azure/devops/server/?view=azure-devops
